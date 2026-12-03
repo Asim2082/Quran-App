@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Quran APP</string>
+    <string name="add_to_favorite">Add to Favorite</string>
+    <string name="pdf_page">PDF Page</string>
+    <string name="loading_surahs">Loading Surahs…</string>
+    <string name="loading_juzz">Loading Juzz…</string>
+    <string name="tab_quran">Quran</string>
+    <string name="tab_hadith">Hadith</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="loading_ayahs">Loading Ayahs…</string>
+    <string name="ayah_label">Ayah</string>
+    <string name="ayah_number_label">ayah Number</string>
+    <string name="chapter_count_label">Chapter Count:</string>
+    <string name="juz_name_placeholder">Juz-Name </string>
+    <string name="english_name_placeholder">English-Name</string>
+    <string name="translation_placeholder">Translation</string>
+    <string name="detail_placeholder">Detail</string>
+    <string name="revelation_placeholder">revelation</string>
+    <string name="loading_pdf">Loading PDF…</string>
+</resources>

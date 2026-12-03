@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/quranFragment"
+        android:icon="@drawable/quran_rehal"
+        android:title="@string/tab_quran"
+        android:iconTint="@color/white"/>
+    <item
+        android:id="@+id/hadithFragment"
+        android:icon="@drawable/book"
+        android:title="@string/tab_hadith"
+        android:iconTint="@color/white"/>
+    <item
+        android:id="@+id/favoritesFragment"
+        android:icon="@drawable/favorite_24"
+        android:title="@string/tab_favorites"
+        android:iconTint="@color/white"/>
+</menu>
